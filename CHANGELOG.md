@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.34.0](https://github.com/kleister/kleister-go/compare/v1.33.0...v1.34.0) (2026-12-07)
+
+* automated release update [skip ci] ([ad988e7](https://github.com/kleister/kleister-go/commit/ad988e71297d8c49a14a4b1984b1933e126b0e0d))
+
+### Dependencies
+
+* **minor:** update module github.com/oapi-codegen/runtime to v1.10.0 ([#216](https://github.com/kleister/kleister-go/issues/216)) ([846dbb1](https://github.com/kleister/kleister-go/commit/846dbb17f3548afbd7e2755d3aba6e401f7dd8a2))
+* **mise:** update dependency goreleaser to v2.20.4 ([#215](https://github.com/kleister/kleister-go/issues/215)) ([a9b094f](https://github.com/kleister/kleister-go/commit/a9b094f1d01d85e63ea5185c9fe7f87985f9131a))
+* **mise:** update dependency goreleaser to v2.20.5 ([#217](https://github.com/kleister/kleister-go/issues/217)) ([15b67eb](https://github.com/kleister/kleister-go/commit/15b67eb545189a27858e3b0a5ddb5d25b18a52bc))
+* **mise:** update dependency prek to v0.5.12 ([#212](https://github.com/kleister/kleister-go/issues/212)) ([f6e53c0](https://github.com/kleister/kleister-go/commit/f6e53c0d79154fdcbb2d7c3a3c5210aa4ef530a2))
+* **mise:** update dependency prek to v0.6.0 ([#213](https://github.com/kleister/kleister-go/issues/213)) ([d4293c0](https://github.com/kleister/kleister-go/commit/d4293c0262a40fb5fa73fea6040896282f0c5965))
+* **mise:** update dependency prek to v0.6.1 ([#218](https://github.com/kleister/kleister-go/issues/218)) ([1f1df1a](https://github.com/kleister/kleister-go/commit/1f1df1a62330a52318e8dabe1e6e729b2daf8a58))
+* **mise:** update dependency task to v3.55.0 ([#214](https://github.com/kleister/kleister-go/issues/214)) ([9962cde](https://github.com/kleister/kleister-go/commit/9962cde5720a76c4ad4047c1f4ccbfb020cbefa6))
+
 ## [1.33.0](https://github.com/kleister/kleister-go/compare/v1.32.0...v1.33.0) (2026-11-23)
 
 ### Features
