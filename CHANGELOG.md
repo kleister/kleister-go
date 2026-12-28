@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.34.1](https://github.com/kleister/kleister-go/compare/v1.34.0...v1.34.1) (2026-12-28)
+
+* automated release update [skip ci] ([b0f64a8](https://github.com/kleister/kleister-go/commit/b0f64a898f8cb0d9fde930f5e39bbb7cb057298e))
+* automated release update [skip ci] ([4fd2d0b](https://github.com/kleister/kleister-go/commit/4fd2d0bd3d22043602fd645287cfefc410132b43))
+
+### Dependencies
+
+* **mise:** update dependency go to v1.27.5 ([#219](https://github.com/kleister/kleister-go/issues/219)) ([9ede728](https://github.com/kleister/kleister-go/commit/9ede728db97cd84cef543057bee2dba1fb9a48aa))
+* **mise:** update dependency golangci-lint to v2.16.0 ([#220](https://github.com/kleister/kleister-go/issues/220)) ([324e98a](https://github.com/kleister/kleister-go/commit/324e98a4757d9512a8c77848181db35c657da676))
+* **mise:** update dependency goreleaser to v2.20.6 ([#222](https://github.com/kleister/kleister-go/issues/222)) ([eb29560](https://github.com/kleister/kleister-go/commit/eb29560510fcb0f7f611270163a9789ff6ef4ca5))
+* **mise:** update dependency goreleaser to v2.20.7 ([#224](https://github.com/kleister/kleister-go/issues/224)) ([cfff23c](https://github.com/kleister/kleister-go/commit/cfff23c6f06269f638c481df693701c9117e494f))
+* **mise:** update dependency prek to v0.6.2 ([#223](https://github.com/kleister/kleister-go/issues/223)) ([1b991fd](https://github.com/kleister/kleister-go/commit/1b991fd323c327c740cd56edbfd153aba0a26996))
+* **mise:** update module go:github.com/golangci/golangci-lint/v2/cmd/golangci-lint to v2.16.0 ([#221](https://github.com/kleister/kleister-go/issues/221)) ([5e742bf](https://github.com/kleister/kleister-go/commit/5e742bfe073221cdc5a0b6f12109cd72048b7fae))
+* **mise:** update module go:github.com/mgechev/revive to v1.18.0 ([#225](https://github.com/kleister/kleister-go/issues/225)) ([47552e3](https://github.com/kleister/kleister-go/commit/47552e33cec018032fb6b70afb7d737c1650d9db))
+* **patch:** update module github.com/oapi-codegen/runtime to v1.10.1 ([#226](https://github.com/kleister/kleister-go/issues/226)) ([0a6f4b2](https://github.com/kleister/kleister-go/commit/0a6f4b23083803beaa9a15aa5bb4456826498831))
+
 ## [1.34.0](https://github.com/kleister/kleister-go/compare/v1.33.0...v1.34.0) (2026-12-07)
 
 * automated release update [skip ci] ([ad988e7](https://github.com/kleister/kleister-go/commit/ad988e71297d8c49a14a4b1984b1933e126b0e0d))
